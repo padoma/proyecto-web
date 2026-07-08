@@ -1,2 +1,2 @@
-# proyecto web
-proyecto web
+# bendito-taller-web
+pagina web bendito taller
